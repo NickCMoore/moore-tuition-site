@@ -7,6 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "",
     "/approach",
     "/subjects",
+    "/trafford-11-plus",
     "/cv",
     "/rates",
     "/resources",

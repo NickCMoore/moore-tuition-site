@@ -1,6 +1,7 @@
 import {
   contactEmail,
   contactPhoneTel,
+  nearbyAreas,
   siteUrl,
 } from "@/lib/site";
 
@@ -24,14 +25,10 @@ export const mooreTuitionJsonLd = {
     addressCountry: "GB",
   },
   areaServed: [
-    {
-      "@type": "City",
-      name: "Lymm",
-      containedInPlace: {
-        "@type": "AdministrativeArea",
-        name: "Cheshire",
-      },
-    },
+    ...nearbyAreas.map((name) => ({
+      "@type": "Place",
+      name,
+    })),
     {
       "@type": "Country",
       name: "United Kingdom",
@@ -50,6 +47,7 @@ export const mooreTuitionJsonLd = {
     "7+ entrance exams",
     "8+ entrance exams",
     "11+ entrance exams",
+    "Trafford grammar school 11+",
     "13+ entrance exams",
     "CEM",
     "GL Assessment",

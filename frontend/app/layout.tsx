@@ -1,7 +1,13 @@
 import type { Metadata } from "next";
 import { Fredoka, Lexend } from "next/font/google";
+import { Analytics } from "@/components/Analytics";
 import { JsonLd } from "@/components/JsonLd";
-import { defaultDescription, siteName, siteUrl } from "@/lib/site";
+import {
+  defaultDescription,
+  googleSiteVerification,
+  siteName,
+  siteUrl,
+} from "@/lib/site";
 import "./globals.css";
 
 const fredoka = Fredoka({
@@ -45,6 +51,9 @@ export const metadata: Metadata = {
     description: defaultDescription,
     images: ["/images/og-image.jpg"],
   },
+  ...(googleSiteVerification
+    ? { verification: { google: googleSiteVerification } }
+    : {}),
   icons: {
     icon: [{ url: "/images/favicon-32.png", sizes: "32x32", type: "image/png" }],
     apple: [{ url: "/images/apple-touch-icon.png", sizes: "180x180" }],
@@ -67,6 +76,7 @@ export default function RootLayout({
         </a>
         <JsonLd />
         {children}
+        <Analytics />
       </body>
     </html>
   );
