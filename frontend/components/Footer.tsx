@@ -14,12 +14,20 @@ export function Footer() {
             {contactPhoneDisplay}
           </a>
         </p>
-        <Link
-          href="/contact"
-          className="font-medium text-blue-deep no-underline hover:underline"
-        >
-          Get in touch
-        </Link>
+        <div className="flex gap-5">
+          <Link
+            href="/trafford-11-plus"
+            className="font-medium text-blue-deep no-underline hover:underline"
+          >
+            Trafford 11+
+          </Link>
+          <Link
+            href="/contact"
+            className="font-medium text-blue-deep no-underline hover:underline"
+          >
+            Get in touch
+          </Link>
+        </div>
       </div>
     </footer>
   );

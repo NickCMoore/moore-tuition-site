@@ -2,6 +2,7 @@ import { Button } from "@/components/Button";
 import { PageHeader } from "@/components/PageHeader";
 import { pageMetadata } from "@/lib/metadata";
 import Image from "next/image";
+import Link from "next/link";
 
 export const metadata = pageMetadata({
   title: "Subjects",
@@ -50,6 +51,11 @@ export default function SubjectsPage() {
             I prepare pupils for a range of formats, including CEM, GL, ISEB and
             school-specific assessments, always tailored to the schools you&apos;re
             aiming for — or to steady progress in English and Maths more generally.
+            Preparing for a local grammar school? See my{" "}
+            <Link href="/trafford-11-plus" className="text-blue-deep hover:underline">
+              Trafford 11+ page
+            </Link>
+            .
           </p>
           <div className="grid gap-6 sm:grid-cols-2">
             {pathways.map((pathway) => (

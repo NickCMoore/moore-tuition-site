@@ -2,6 +2,7 @@ import { Button } from "@/components/Button";
 import { pageMetadata } from "@/lib/metadata";
 import Image from "next/image";
 import Link from "next/link";
+import { googleReviewUrl } from "@/lib/site";
 
 export const metadata = pageMetadata({
   title: "Home",
@@ -107,6 +108,18 @@ export default function HomePage() {
               in professional assessment development, I understand entrance exams
               from both sides: how children experience them and how they&apos;re
               built.
+            </p>
+            <p className="mt-4 text-lg leading-relaxed text-muted">
+              Based in Lymm, I teach families across Warrington, Altrincham,
+              Sale and Knutsford, in person or online, preparing children for
+              the{" "}
+              <Link
+                href="/trafford-11-plus"
+                className="font-medium text-blue-deep hover:underline"
+              >
+                Trafford grammar school 11+
+              </Link>{" "}
+              and for independent schools around Manchester and Cheshire.
             </p>
             <p className="mt-4 text-lg leading-relaxed text-muted">
               Whether your child is preparing for highly competitive schools or
@@ -244,6 +257,17 @@ export default function HomePage() {
               </blockquote>
             ))}
           </div>
+          {googleReviewUrl ? (
+            <p className="mt-6">
+              <a
+                href={googleReviewUrl}
+                className="font-medium text-blue-deep hover:underline"
+                rel="noopener"
+              >
+                Read more reviews, or leave one, on Google →
+              </a>
+            </p>
+          ) : null}
           <p className="mt-6 max-w-3xl text-muted">
             Happy to talk through how sessions work and whether I&apos;m a good
             fit for your child.{" "}
